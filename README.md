@@ -1,5 +1,5 @@
 # Overview
-This is an executable file which allows you to input your own API keys for a chatbot of a model of your choice. <b>
+This is an executable file which allows you to input your own API keys for a chatbot of a model of your choice. <br>
 It would be an .exe program that allows you to access your API keys everywhere without browsers.
 ## Initiatives
 This whole project came from a person who is frustrated with all the tabs he has to open while working as an intern.
